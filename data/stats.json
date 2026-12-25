@@ -1,0 +1,35 @@
+{
+  "merged_total": 547,
+  "merged": {
+    "DitriXNew/EDT-MCP": 452,
+    "Xelgo/better-tools": 72,
+    "Untru/ibcmd-rs": 20
+  },
+  "own": {
+    "edt-sonarq-plugin": {
+      "stars": 13,
+      "releases": 19,
+      "version": "v1.0.2",
+      "downloads": 301
+    },
+    "naparnik-agent": {
+      "stars": 4,
+      "releases": 16,
+      "version": "v0.3.56",
+      "downloads": 312
+    },
+    "edt-plugin-pack": {
+      "stars": 31,
+      "releases": 36,
+      "version": "v2.3.0",
+      "downloads": 229
+    },
+    "edt-fast-button": {
+      "stars": 4,
+      "releases": 6,
+      "version": "v0.1.5",
+      "downloads": 164
+    }
+  },
+  "changed": "2026-12-25"
+}

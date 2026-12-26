@@ -1,8 +1,8 @@
 {
-  "merged_total": 547,
+  "merged_total": 600,
   "merged": {
-    "DitriXNew/EDT-MCP": 452,
-    "Xelgo/better-tools": 72,
+    "DitriXNew/EDT-MCP": 459,
+    "Xelgo/better-tools": 118,
     "Untru/ibcmd-rs": 20
   },
   "own": {
@@ -14,22 +14,22 @@
     },
     "naparnik-agent": {
       "stars": 4,
-      "releases": 16,
-      "version": "v0.3.56",
-      "downloads": 312
+      "releases": 28,
+      "version": "v0.3.85",
+      "downloads": 561
     },
     "edt-plugin-pack": {
-      "stars": 31,
+      "stars": 32,
       "releases": 36,
       "version": "v2.3.0",
-      "downloads": 229
+      "downloads": 231
     },
     "edt-fast-button": {
       "stars": 4,
       "releases": 6,
       "version": "v0.1.5",
-      "downloads": 164
+      "downloads": 165
     }
   },
-  "changed": "2026-12-25"
+  "changed": "2026-12-26"
 }

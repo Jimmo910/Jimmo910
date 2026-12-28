@@ -1,8 +1,8 @@
 {
-  "merged_total": 619,
+  "merged_total": 625,
   "merged": {
     "DitriXNew/EDT-MCP": 460,
-    "Xelgo/better-tools": 136,
+    "Xelgo/better-tools": 142,
     "Untru/ibcmd-rs": 20
   },
   "own": {
@@ -22,7 +22,7 @@
       "stars": 32,
       "releases": 36,
       "version": "v2.3.0",
-      "downloads": 231
+      "downloads": 233
     },
     "edt-fast-button": {
       "stars": 4,
@@ -31,5 +31,5 @@
       "downloads": 165
     }
   },
-  "changed": "2026-12-27"
+  "changed": "2026-12-28"
 }

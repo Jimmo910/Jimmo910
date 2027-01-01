@@ -22,6 +22,8 @@
 
 ## Свои проекты
 
+**[bsl-architect](https://github.com/Jimmo910/bsl-architect)** — анализатор архитектуры кода 1С. По исходникам проекта EDT строит карту вызовов, сверяет её с вашими слоями и контрактами, находит циклы и показывает, что меняет merge request. Это программа на Rust для командной строки, платформа и база ей не нужны. Код открыт под MIT.
+
 <p>
   <a href="https://github.com/Jimmo910/edt-sonarq-plugin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/edt-sonarq-plugin-dark.svg"><img src="assets/edt-sonarq-plugin-light.svg" width="418" alt="SonarQ in EDT: замечания SonarQube к коду 1С прямо в редакторе 1C:EDT"></picture></a>
   <a href="https://github.com/Jimmo910/naparnik-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/naparnik-agent-dark.svg"><img src="assets/naparnik-agent-light.svg" width="418" alt="Naparnik Agent: ИИ-агент в терминале, работает через API 1С:Напарник"></picture></a>

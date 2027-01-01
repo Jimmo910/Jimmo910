@@ -23,7 +23,7 @@ FONT = json.loads((ROOT / "scripts/font/glyphs.json").read_text("utf-8"))
 
 LOGIN = "Jimmo910"
 OWN = ["edt-sonarq-plugin", "naparnik-agent", "edt-plugin-pack", "edt-fast-button"]
-CONTRIB = ["DitriXNew/EDT-MCP", "Xelgo/better-tools", "Untru/ibcmd-rs"]
+CONTRIB = ["DitriXNew/EDT-MCP", "Xelgo/better-tools", "1c-neurofish/ibcmd-rs"]
 
 THEMES = {
     "light": dict(ground="#FFD83D", ink="#1A190F", line="#1A190F",
@@ -237,7 +237,7 @@ def card(st, repo, theme):
 def contrib(st, theme):
     c = THEMES[theme]
     names = {"DitriXNew/EDT-MCP": "EDT-MCP", "Xelgo/better-tools": "Better Tools",
-             "Untru/ibcmd-rs": "ibcmd-rs"}
+             "1c-neurofish/ibcmd-rs": "ibcmd-rs"}
     s = Svg(840, 170, "Слитые pull request: " + ", ".join(
         f"{names[r]} {st['merged'][r]}" for r in CONTRIB))
     s.rect(.5, .5, 839, 169, c["card"], 6, f' stroke="{c["edge"]}"')

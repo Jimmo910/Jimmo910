@@ -44,7 +44,7 @@
 
 - **[EDT-MCP](https://github.com/DitriXNew/EDT-MCP)** открывает ИИ-помощнику проект внутри 1C:EDT. Мои [PR](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AJimmo910+is%3Amerged): работа с метаданными, формами и СКД, отладка, маскирование персональных данных.
 - **[Better Tools](https://github.com/Xelgo/better-tools)** — отдельная IDE для 1С. Мои [PR](https://github.com/Xelgo/better-tools/pulls?q=is%3Apr+author%3AJimmo910+is%3Amerged): конструктор запросов, редактор кода, запуск без Python.
-- **[ibcmd-rs](https://github.com/Untru/ibcmd-rs)** выгружает и загружает конфигурации 1С. Мои [PR](https://github.com/Untru/ibcmd-rs/pulls?q=is%3Apr+author%3AJimmo910+is%3Amerged): файловые базы и приёмочные тесты.
+- **[ibcmd-rs](https://github.com/1c-neurofish/ibcmd-rs)** выгружает и загружает конфигурации 1С. Мои [PR](https://github.com/1c-neurofish/ibcmd-rs/pulls?q=is%3Apr+author%3AJimmo910+is%3Amerged): файловые базы и приёмочные тесты.
 
 Ещё обновил поддержку языка 1С в [Serena](https://github.com/oraios/serena/pull/2202). В EDT-MCP я первый по числу коммитов и могу сливать PR сам: на 25.12.2026 слил 157 из 452, остальные принял владелец.
 

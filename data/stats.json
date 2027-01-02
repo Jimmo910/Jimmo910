@@ -1,13 +1,13 @@
 {
-  "merged_total": 680,
+  "merged_total": 700,
   "merged": {
     "DitriXNew/EDT-MCP": 460,
-    "Xelgo/better-tools": 176,
-    "1c-neurofish/ibcmd-rs": 39
+    "Xelgo/better-tools": 185,
+    "1c-neurofish/ibcmd-rs": 50
   },
   "own": {
     "edt-sonarq-plugin": {
-      "stars": 13,
+      "stars": 14,
       "releases": 19,
       "version": "v1.0.2",
       "downloads": 302
@@ -31,5 +31,5 @@
       "downloads": 171
     }
   },
-  "changed": "2027-01-01"
+  "changed": "2027-01-02"
 }
